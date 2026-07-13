@@ -1,16 +1,28 @@
-## Hi there 👋
+# N7314x
+Hi there, I am a developer learning C++ and building projects to increase my understanding of the language, Linux, and software development.
 
-<!--
-**n7314x/n7314x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Where I'm at
+- Learning modern C++
+- Building command line apps and games
+- Improving my knowledge of Git and GitHub
+- Working with Linux through Crostini
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### C++ Adventure Game
+A text-based adventure game featuring branching decisions
+
+### ChromeOS Cleaner
+A command line app for finding unnecessary files and freeing storage inside ChromeOS Crostini.
+
+## Tools
+- C++
+- Git and GitHub
+- Linux
+- Windows 11
+- Neovim
+- Visual Studio Code
+- ChromeOS Crostini
+
+## Contact me
+You can contact me at **n9007310@gmail.com**.
