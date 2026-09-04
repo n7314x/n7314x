@@ -7,14 +7,6 @@ Hi there, I am a developer learning C++ and building projects to increase my und
 - Improving my knowledge of Git and GitHub
 - Working with Linux through Crostini
 
-## Projects
-
-### C++ Adventure Game
-A text-based adventure game featuring branching decisions
-
-### ChromeOS Cleaner
-A command line app for finding unnecessary files and freeing storage inside ChromeOS Crostini.
-
 ## Tools
 - C++
 - Git and GitHub
@@ -25,4 +17,4 @@ A command line app for finding unnecessary files and freeing storage inside Chro
 - ChromeOS Crostini
 
 ## Contact me
-You can contact me at **n9007310@gmail.com**.
+You can contact me at **contact@n9007314.xyz**.
